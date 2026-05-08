@@ -1,0 +1,35 @@
+.card {
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+.card h2 {
+  font-size: 20px;
+  margin: 10px 0;
+}
+.card .price {
+  color: #ff6600;
+  font-size: 24px;
+  font-weight: bold;
+  display: block;
+  margin: 10px 0;
+}
+.card button {
+  background: #ff6600;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.card button:hover {
+  opacity: 0.8;
+}
+
+/*# sourceMappingURL=styles.css.map */
